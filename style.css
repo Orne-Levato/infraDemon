@@ -1,0 +1,198 @@
+/*cursor dea*/
+
+
+
+/*INDEX*/
+
+
+
+.home {
+
+    
+
+   
+    /*background-color: rgb(74, 61, 61);*/
+   
+    background-image: url(Imagenes/fondito_gotico.jpeg);
+    background-size: cover; /*Hace que la imagen de fondo 
+    cubra todo el contenedor, aunque tenga que recortar partes, pero sin deformarla.*/
+
+        margin-top: 10vh; /* para que no quede escondido debajo del contenedor fijo */
+     
+      
+}
+
+.container-fluid{
+    background-color: #380d16 ;
+    position: fixed;    /* se queda arriba todo el tiempo*/
+    height: 10vh;
+    width: 100%;  
+    top: 0;
+    left: 0;
+    z-index: 1000; /* para que esté encima de otros elementos */
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /*flex-wrap: wrap;  permite que baje en pantallas pequeñas */
+
+    box-shadow: 3px 3px 3px rgba(43, 20, 20, 0.577);
+    filter: drop-shadow(1px 1px black);
+
+    background: conic-gradient( from 150grad, #000000, #1f1214 ) /*DEGRADEEEE AAAAAAA*/
+    
+}
+
+.AAA{
+    
+/*    display: inline-block; */
+    filter: drop-shadow(1px 1px 10px #512424);
+    padding: 10px 20px;
+    margin: 60px;
+   /* padding-left: 20px;*/
+    padding-right: 20px;
+    font-family: "italic";
+    font-size: 15px;
+
+    /*vidrio*/
+    /*border-top: 2px solid #FFFFFF75;
+    border-left: 2px solid #FFFFFF75;*/
+   /* border: 2px solid #2b1138;*/
+
+    box-shadow: 5px 5px 12px #00000035;
+    background: #FFFFFF25;
+    border-radius: 5px;
+    overflow: hidden;
+    backdrop-filter: blur(4px);
+    color: rgb(209, 206, 206) ;
+    font-style: italic;
+    font-weight: 700;
+    
+
+
+}
+
+.AAA:active{
+    transform: scale(0.96)
+}
+
+.AAA:hover {
+
+    box-shadow: 
+    0 0 5px  rgba(174, 69, 69, 0.541),
+    0 0 10px  rgba(174, 69, 69, 0.541), 
+    0 0 10px  rgba(174, 69, 69, 0.541),
+    0 0 10px  rgba(174, 69, 69, 0.541),
+    0 0 10px  rgba(174, 69, 69, 0.541);
+
+
+}
+
+.dea{
+    text-align: center;
+    color:#dad9d9;
+    filter: drop-shadow(30px 6px 5px 5px #2c0911);
+
+    background-color: #35242a;
+    margin-top: 80px;
+    margin-left: 80px;
+    margin-right: 80px;
+    padding: 10px;
+    background: radial-gradient(#4f2530, #633040, rgb(53, 23, 28)); /*DEGRADEEE*/
+    
+}
+
+.container-fluid img {
+    height: 90%;
+    margin: 5%;
+    border-radius: 20%;
+    box-shadow: -3px 3px 20px rgba(81, 49, 83, 0.7); /* sombra inclinada */
+    /*filter: drop-shadow(5px 5px 10px black);*/
+}
+
+.titulo-demon {
+
+    /*gap es una propiedad de CSS que define el espacio entre los elementos 
+    hijos dentro de un contenedor que usa flexbox o grid.
+    es como decirle "dejame un huequito entre cada cosa", 
+    sin tener que estar poniendo margin-right o margin-left a cada elemento.*/
+
+    font-family: 'Libertinus Sans';
+    font-weight: 400;
+    font-style: italic;
+    font-size: 30px;
+    display: flex;
+    margin-right: auto;
+    color: rgb(213, 212, 212) ;
+    /*box-shadow: -3px 3px 20px rgba(81, 49, 83, 0.7);*/
+    /*gap: 30px;*/
+    filter: drop-shadow(3px 3px 1px #2f215e)
+}
+
+.Carruselito{
+    
+    justify-items: center;
+    display: flex;
+    width: 900px;
+    height: 300px;
+    margin: 50px;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: #380d16;
+
+    margin-left: 250px;
+
+}
+
+.card {
+    
+    flex: 1; /*para que todas las imagenes midan lo mismo*/
+    transition: flex .7s;
+    cursor: pointer;
+}
+
+.card:hover{
+    flex: 3;
+}
+
+.card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.data{
+
+    color: #dad9d9;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #35242a;
+    padding: 30px;
+    margin: 50px;
+
+}
+
+.washap{
+    width: 100px;       /* tamaño chiquito pero visible */
+    height: auto;      /* cuadrado */
+    object-fit: cover; /* mantiene la proporción sin deformar */
+   
+    position: fixed;  /* lo mantiene en el mismo lugar */
+  top: 80%;           /* pegado arriba */
+  left: 0;          /* pegado a la izquierda */
+  z-index: 1000;    /* que no quede debajo de nada */
+    
+}
+
+/*INFO*/
+
+.mititexto{
+
+   color: #dad9d9;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #35242a;
+    padding: 40px;
+    margin: 50px;
+    box-shadow: 2px 2px 5px 5px #dad9d94e;
+    
+    margin-top: 90px;
+}
